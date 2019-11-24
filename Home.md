@@ -11,3 +11,5 @@ ask the user for x
 
 ask the user for the operators, ie, +, -, / or * 
 
+output the value of the result
+
